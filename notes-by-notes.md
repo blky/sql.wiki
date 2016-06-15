@@ -1,0 +1,24 @@
+### from schema table 
+ 	
+
+`SELECT ' select top 5 '' '' as [' + table_name + '], * from ' + TABLE_NAME FROM INFORMATION_SCHEMA.TABLES`
+
+`where TABLE_SCHEMA like 'dbo' and TABLE_TYPE like 'BASE%' and TABLE_NAME like '%shipment%'`
+
+### XML for single line output
+
+`SELECT st.SITE_NUMBER,`
+
+`(`
+
+`SELECT pt.SCREENING_NUM + ',' FROM Patients pt`
+
+`where pt.SITE_ID = st.SITE_ID`
+
+`order by pt.SCREENING_NUM`
+
+`for XML path ('')`
+
+`)`
+
+`FROM Sites st`
