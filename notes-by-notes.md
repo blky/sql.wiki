@@ -22,3 +22,15 @@
 `)`
 
 `FROM Sites st`
+
+### COALESCE FUNC
+
+`declare @scrNames nvarchar(255)`
+
+`SELECT @scrNames = COALESCE (@scrNames,'' ) + pt.SCREENING_NUM + ',' FROM Patients pt`
+
+`join Sites st on st.SITE_ID = pt.SITE_ID`
+
+`where st.SITE_NUMBER =101`
+
+`print @scrNames`
