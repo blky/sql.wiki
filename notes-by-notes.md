@@ -1,3 +1,15 @@
+### CREATE TABLE 
+` CREATE TABLE [t10](
+[id] [INT] NULL
+)
+
+DECLARE @cnt INT = 1
+WHILE @cnt < 11
+BEGIN
+INSERT INTO t10 (id) VALUES (@cnt)
+SET @cnt = @cnt + 1
+END
+ `
 ### from schema table 
  	
 
