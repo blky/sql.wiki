@@ -1,4 +1,3 @@
-###dynamic pivotal 
      	
 
 DECLARE @sql AS NVARCHAR(2000);
