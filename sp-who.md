@@ -1,4 +1,5 @@
-`CREATE TABLE #sp_who2 (SPID INT,Status VARCHAR(255),`
+### sp who
+   ` CREATE TABLE #sp_who2 (SPID INT,Status VARCHAR(255),`
       `Login  VARCHAR(255),HostName  VARCHAR(255),`
       `BlkBy  VARCHAR(255),DBName  VARCHAR(255),`
       `Command VARCHAR(255),CPUTime INT,`
