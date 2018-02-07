@@ -1,1 +1,1 @@
-wiki by pz
+wiki by pz https://github.com/blky/sql/wiki
